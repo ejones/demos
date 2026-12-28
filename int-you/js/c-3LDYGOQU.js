@@ -1,4 +1,4 @@
-import{a as g}from"./c-QEHHFOKZ.js";import{fa as w,sa as B}from"./c-O25UYY3Z.js";import"./c-6ERLIQWJ.js";var p=["rest","open","pinch","grip","point"],x={flat:{open:.8,rest:.2},hold:{grip:.52,pinch:.48},edge:{pinch:.62,rest:.38},steady:{pinch:.34,open:.3,rest:.36},phone:{grip:.96,rest:.04}},v=new Map,b=`
+import{a as g}from"./c-XCWDQTTQ.js";import{fa as w,sa as B}from"./c-PYTDX3FO.js";import"./c-24HENN4C.js";var p=["rest","open","pinch","grip","point"],x={flat:{open:.8,rest:.2},hold:{grip:.52,pinch:.48},edge:{pinch:.62,rest:.38},steady:{pinch:.34,open:.3,rest:.36},phone:{grip:.96,rest:.04}},v=new Map,b=`
 uniform vec3 uBend;                    // toward (x, y), by z radians
 void wristAt( const in float z, out vec3 c, out vec3 zz, out vec3 b ) {
   const float A = -.004, L = .052; float th = uBend.z * clamp( ( z - A ) / L, 0.0, 1.0 ), k = max( uBend.z, 1e-4 ) / L;

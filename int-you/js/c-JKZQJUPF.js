@@ -1,0 +1,1 @@
+var t=new URL("../",import.meta.url),r=e=>{let s=new URL(e.replace(/^src\/chapters\//,"js/"),t);return/\.js$/.test(s.pathname)&&s.searchParams.set("v","00f120c453"),s.href},n=e=>new URL("assets/"+e,t).href,o=r("js/reel.js");export{r as a,n as b,o as c};

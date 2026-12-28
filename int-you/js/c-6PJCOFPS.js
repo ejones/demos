@@ -1,4 +1,4 @@
-import{a as Re}from"./c-IW6XE6CF.js";import{b as Y}from"./c-5YLH6RSL.js";import{A as X,D as he,E as L,H as j,J as V,Ma as xe,Nb as we,Ob as R,P as W,Q as U,ba as de,c as ue,e as re,fa as b,ia as q,ja as F,na as pe,oa as me,qa as ge,rb as be,s as _,sa as Ee,t as G,u as $,wa as ae,y as H}from"./c-O25UYY3Z.js";import{b as v}from"./c-6ERLIQWJ.js";var ie=10,A=(i,e,r)=>{if(!R[i].includes(e))throw new Error(`shading: ${i} has changed; cannot patch`);R[i]=R[i].replace(e,r)};R.lightmap_pars_fragment+=`
+import{a as Re}from"./c-GZ2N5QS3.js";import{b as Y}from"./c-JKZQJUPF.js";import{A as X,D as he,E as L,H as j,J as V,Ma as xe,Nb as we,Ob as R,P as W,Q as U,ba as de,c as ue,e as re,fa as b,ia as q,ja as F,na as pe,oa as me,qa as ge,rb as be,s as _,sa as Ee,t as G,u as $,wa as ae,y as H}from"./c-PYTDX3FO.js";import{b as v}from"./c-24HENN4C.js";var ie=10,A=(i,e,r)=>{if(!R[i].includes(e))throw new Error(`shading: ${i} has changed; cannot patch`);R[i]=R[i].replace(e,r)};R.lightmap_pars_fragment+=`
 #ifdef BAKED
   uniform sampler2D uLmB;
   uniform vec3 uLmK;                // scale A, scale B, mix
